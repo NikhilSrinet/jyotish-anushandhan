@@ -1,0 +1,292 @@
+<?php include("include/header.php"); ?>
+<div class="abc">
+   
+
+
+
+<style>
+  
+/* Naukari Dosh Section CSS */
+.as_naukaridosh_wrapper {
+    padding: 80px 0;
+}
+.as_naukaridosh_box {
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    text-align: center;
+}
+.as_naukaridosh_box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.as_icon svg {
+    fill: #FF9933;
+    margin-bottom: 10px;
+}
+.as_subheading {
+    font-size: 1.2rem;
+    color: #2C3E50;
+    margin-bottom: 10px;
+}
+.as_font14 {
+    font-size: 14px;
+    line-height: 1.6;
+}
+.as_naukaridosh_img {
+    max-width: 100%;
+    height: auto;
+    position: relative;
+}
+.as_naukaridosh_circle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    opacity: 0.8;
+    background: radial-gradient(circle, rgba(255,153,51,0.5), transparent);
+}
+.as_link {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 14px;
+}
+.as_link:hover {
+    text-decoration: underline;
+}
+.as_language_toggle .as_btn {
+    transition: background 0.2s;
+}
+.as_language_toggle .as_btn:hover {
+    background: #e6892e;
+}
+.as_booking_form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+.as_input_feild {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.as_btn {
+    cursor: pointer;
+}
+.as_btn:hover {
+    background: #e6892e;
+}
+.accordion-button {
+    background: #fff;
+    color: #2C3E50;
+    font-size: 1.1rem;
+}
+.accordion-button:not(.collapsed) {
+    background: #FF9933;
+    color: #fff;
+}
+.accordion-body {
+    background: #f9f9f9;
+    font-size: 14px;
+    line-height: 1.6;
+}
+@media (max-width: 767px) {
+    .as_naukaridosh_wrapper {
+        padding: 40px 0;
+    }
+    .as_heading_center {
+        font-size: 1.5rem;
+    }
+    .as_subheading {
+        font-size: 1.1rem;
+    }
+    .as_booking_form {
+        padding: 0 15px;
+    }
+}
+</style>
+
+
+
+
+
+
+<!-- Breadcrumb Section -->
+<section class="as_breadcrum_wrapper">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h1 class="as_heading as_heading_center" style="color: #FF9933;" data-en="Naukari Dosh" data-hi="नौकरी दोष">Naukari Dosh / नौकरी दोष</h1>
+                <ul class="breadcrumb">
+                    <li><a href="index.php">Home</a></li>
+                    <li><a href="index.php#services">Services</a></li>
+                    <li>Naukari Dosh</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Naukari Dosh Section -->
+<section class="as_naukaridosh_wrapper as_padderTop80 as_padderBottom80">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h1 class="as_heading as_heading_center" style="color: #FF9933;" data-en="Naukari Dosh Remedies" data-hi="नौकरी दोष उपाय">Naukari Dosh Remedies / नौकरी दोष उपाय</h1>
+                <span aria-label="Decorative underline for section header">
+                    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="15" viewBox="0 0 240 15">
+                        <image id="Vector_Smart_Object" data-name="Vector Smart Object" width="240" height="15" xlink:href="data:img/png;base64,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"/>
+                    </svg>
+                </span>
+                <p class="as_font14 as_padderTop20 as_padderBottom20" data-en="At Jyotish Anusandhan, Acharya Sri Shivshankar Mishra Ji, with over 25 years of expertise in Vedic and KP astrology, provides tailored remedies to overcome Naukari Dosh, helping you achieve career success and stability." data-hi="ज्योतिष अनुसंधान में, आचार्य श्री शिवशंकर मिश्रा जी, जिनके पास वैदिक और केपी ज्योतिष में 25+ वर्षों की विशेषज्ञता है, नौकरी दोष को दूर करने के लिए अनुकूलित उपाय प्रदान करते हैं, जिससे आपको करियर में सफलता और स्थिरता प्राप्त हो।">At Jyotish Anusandhan, Acharya Sri Shivshankar Mishra Ji, with over 25 years of expertise in Vedic and KP astrology, provides tailored remedies to overcome Naukari Dosh, helping you achieve career success and stability. / ज्योतिष अनुसंधान में, आचार्य श्री शिवशंकर मिश्रा जी, जिनके पास वैदिक और केपी ज्योतिष में 25+ वर्षों की विशेषज्ञता है, नौकरी दोष को दूर करने के लिए अनुकूलित उपाय प्रदान करते हैं, जिससे आपको करियर में सफलता और स्थिरता प्राप्त हो।</p>
+                <div class="as_language_toggle text-center mb-3">
+                    <button onclick="toggleLanguage('en')" class="as_btn" style="background: #FF9933; color: #fff; padding: 8px 15px; border-radius: 5px; margin-right: 10px;">English</button>
+                    <button onclick="toggleLanguage('hi')" class="as_btn" style="background: #FF9933; color: #fff; padding: 8px 15px; border-radius: 5px;">हिन्दी</button>
+                </div>
+            </div>
+        </div>
+        <div class="row as_verticle_center">
+             <div class="col-lg-6 col-md-12 col-sm-12">
+                <div class="as_service_img">
+                    <img src="assets/images/service_img2.png" alt="" class="as_service_circle img-responsive">
+                    <img src="assets/images/unnamed.jpg" alt="" class="as_service_img img-responsive">
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12 col-sm-12">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                        <div class="as_naukaridosh_box">
+                            <span class="as_icon" aria-label="Career Puja Icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 70 70">
+                                    <path d="M35,0A35,35,0,1,0,70,35,35,35,0,0,0,35,0Zm0,64A29,29,0,1,1,64,35,29,29,0,0,1,35,64ZM45,25H25v-5h20ZM45,45H25v-5h20ZM35,55a5,5,0,1,0-5-5A5,5,0,0,0,35,55Zm0-40a5,5,0,1,0,5,5A5,5,0,0,0,35,15Z"/>
+                                </svg>
+                            </span>
+                            <h4 class="as_subheading" data-en="Career Puja" data-hi="करियर पूजा">Career Puja / करियर पूजा</h4>
+                            <p class="as_font14" data-en="Performing puja for Sun or Saturn at sacred sites can remove career obstacles and enhance professional growth." data-hi="पवित्र स्थानों पर सूर्य या शनि की पूजा करने से करियर की बाधाएँ दूर हो सकती हैं और पेशेवर विकास को बढ़ावा मिल सकता है।">Performing puja for Sun or Saturn at sacred sites can remove career obstacles and enhance professional growth. / पवित्र स्थानों पर सूर्य या शनि की पूजा करने से करियर की बाधाएँ दूर हो सकती हैं और पेशेवर विकास को बढ़ावा मिल सकता है।</p>
+                            <a href="naukaridosh_remedy.html?upay=puja" class="as_link" style="color: #FF9933; text-decoration: none;">Learn More <span>...</span></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                        <div class="as_naukaridosh_box">
+                            <span class="as_icon" aria-label="Gemstone Remedies Icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 70 70">
+                                    <path d="M35,0A35,35,0,1,0,70,35,35,35,0,0,0,35,0Zm0,64A29,29,0,1,1,64,35,29,29,0,0,1,35,64ZM45,30H40V20H30v10H25v10h10v10h10V40h10Z"/>
+                                </svg>
+                            </span>
+                            <h4 class="as_subheading" data-en="Gemstone Remedies" data-hi="रत्न उपाय">Gemstone Remedies / रत्न उपाय</h4>
+                            <p class="as_font14" data-en="Wearing Ruby for Sun or Emerald for Mercury, as prescribed by Acharya Ji, can strengthen career prospects and reduce dosh effects." data-hi="आचार्य जी द्वारा निर्धारित सूर्य के लिए माणिक्य या बुध के लिए पन्ना पहनने से करियर की संभावनाएँ मजबूत हो सकती हैं और दोष के प्रभाव कम हो सकते हैं।">Wearing Ruby for Sun or Emerald for Mercury, as prescribed by Acharya Ji, can strengthen career prospects and reduce dosh effects. / आचार्य जी द्वारा निर्धारित सूर्य के लिए माणिक्य या बुध के लिए पन्ना पहनने से करियर की संभावनाएँ मजबूत हो सकती हैं और दोष के प्रभाव कम हो सकते हैं।</p>
+                            <a href="naukaridosh_remedy.html?upay=gemstone" class="as_link" style="color: #FF9933; text-decoration: none;">Learn More <span>...</span></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                        <div class="as_naukaridosh_box">
+                            <span class="as_icon" aria-label="Mantra Chanting Icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 70 70">
+                                    <path d="M35,0A35,35,0,1,0,70,35,35,35,0,0,0,35,0Zm0,64A29,29,0,1,1,64,35,29,29,0,0,1,35,64ZM25,20H45v10H25Zm0,20H45v10H25Z"/>
+                                </svg>
+                            </span>
+                            <h4 class="as_subheading" data-en="Mantra Chanting" data-hi="मंत्र जाप">Mantra Chanting / मंत्र जाप</h4>
+                            <p class="as_font14" data-en="Chanting the Surya mantra 'Om Suryaya Namah' or Vishnu mantra daily can attract job opportunities and career stability." data-hi="'ॐ सूर्याय नमः' या विष्णु मंत्र का दैनिक जाप नौकरी के अवसरों और करियर स्थिरता को आकर्षित कर सकता है।">Chanting the Surya mantra 'Om Suryaya Namah' or Vishnu mantra daily can attract job opportunities and career stability. / 'ॐ सूर्याय नमः' या विष्णु मंत्र का दैनिक जाप नौकरी के अवसरों और करियर स्थिरता को आकर्षित कर सकता है।</p>
+                            <a href="naukaridosh_remedy.html?upay=mantra" class="as_link" style="color: #FF9933; text-decoration: none;">Learn More <span>...</span></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                        <div class="as_naukaridosh_box">
+                            <span class="as_icon" aria-label="Vastu Corrections Icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 70 70">
+                                    <path d="M35,0A35,35,0,1,0,70,35,35,35,0,0,0,35,0Zm0,64A29,29,0,1,1,64,35,29,29,0,0,1,35,64ZM30,25H25v10h5Zm10,0H35v10h5Zm5,15H25v10h20Z"/>
+                                </svg>
+                            </span>
+                            <h4 class="as_subheading" data-en="Vastu Corrections" data-hi="वास्तु सुधार">Vastu Corrections / वास्तु सुधार</h4>
+                            <p class="as_font14" data-en="Implementing Vastu remedies for the workplace, like placing a pyramid in the north-east, can remove career blockages." data-hi="कार्यस्थल के लिए वास्तु उपाय, जैसे उत्तर-पूर्व में पिरामिड रखना, करियर की रुकावटों को दूर कर सकता है।">Implementing Vastu remedies for the workplace, like placing a pyramid in the north-east, can remove career blockages. / कार्यस्थल के लिए वास्तु उपाय, जैसे उत्तर-पूर्व में पिरामिड रखना, करियर की रुकावटों को दूर कर सकता है।</p>
+                            <a href="naukaridosh_remedy.html?upay=vastu" class="as_link" style="color: #FF9933; text-decoration: none;">Learn More <span>...</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Booking CTA Section -->
+        <div class="row as_padderTop40">
+            <div class="col-lg-12 text-center">
+                <h2 class="as_heading" style="color: #FF9933;" data-en="Book a Naukari Dosh Consultation" data-hi="नौकरी दोष परामर्श बुक करें">Book a Naukari Dosh Consultation / नौकरी दोष परामर्श बुक करें</h2>
+                <p class="as_font14" data-en="Schedule a personalized consultation with Acharya Ji to analyze your Naukari Dosh and receive tailored remedies for career success." data-hi="आचार्य जी के साथ व्यक्तिगत परामर्श बुक करें ताकि आपके नौकरी दोष का विश्लेषण हो और करियर सफलता के लिए अनुकूलित उपाय प्राप्त हों।">Schedule a personalized consultation with Acharya Ji to analyze your Naukari Dosh and receive tailored remedies for career success. / आचार्य जी के साथ व्यक्तिगत परामर्श बुक करें ताकि आपके नौकरी दोष का विश्लेषण हो और करियर सफलता के लिए अनुकूलित उपाय प्राप्त हों।</p>
+                <div class="as_booking_form">
+                    <form action="submit_booking.html" method="post">
+                        <input type="text" name="name" placeholder="Your Name" class="as_input_feild" required>
+                        <input type="email" name="email" placeholder="Your Email" class="as_input_feild" required>
+                        <select name="naukaridosh_upay" class="as_input_feild" required>
+                            <option value="">Select Naukari Dosh Remedy</option>
+                            <option value="puja">Career Puja</option>
+                            <option value="gemstone">Gemstone Remedies</option>
+                            <option value="mantra">Mantra Chanting</option>
+                            <option value="vastu">Vastu Corrections</option>
+                        </select>
+                        <button type="submit" class="as_btn" style="background: #FF9933; color: #fff; padding: 10px 20px; border-radius: 5px;">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- FAQ Section -->
+        <div class="row as_padderTop40">
+            <div class="col-lg-12">
+                <h2 class="as_heading text-center" style="color: #FF9933;" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले प्रश्न">Frequently Asked Questions / अक्सर पूछे जाने वाले प्रश्न</h2>
+                <div class="accordion" id="naukaridoshFAQ">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq1">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1" data-en="What is Naukari Dosh?" data-hi="नौकरी दोष क्या है?">
+                                What is Naukari Dosh? / नौकरी दोष क्या है?
+                            </button>
+                        </h2>
+                        <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="faq1" data-bs-parent="#naukaridoshFAQ">
+                            <div class="accordion-body" data-en="Naukari Dosh refers to astrological afflictions caused by malefic planets or weak 10th house placements, leading to career obstacles and job instability." data-hi="नौकरी दोष उन ज्योतिषीय दोषों को संदर्भित करता है जो अशुभ ग्रहों या कमजोर 10वें भाव की स्थिति के कारण उत्पन्न होते हैं, जिससे करियर में बाधाएँ और नौकरी की अस्थिरता होती है।">
+                                Naukari Dosh refers to astrological afflictions caused by malefic planets or weak 10th house placements, leading to career obstacles and job instability. / नौकरी दोष उन ज्योतिषीय दोषों को संदर्भित करता है जो अशुभ ग्रहों या कमजोर 10वें भाव की स्थिति के कारण उत्पन्न होते हैं, जिससे करियर में बाधाएँ और नौकरी की अस्थिरता होती है।
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2" data-en="How can I identify Naukari Dosh in my horoscope?" data-hi="मैं अपनी कुंडली में नौकरी दोष की पहचान कैसे कर सकता हूँ?">
+                                How can I identify Naukari Dosh in my horoscope? / मैं अपनी कुंडली में नौकरी दोष की पहचान कैसे कर सकता हूँ?
+                            </button>
+                        </h2>
+                        <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2" data-bs-parent="#naukaridoshFAQ">
+                            <div class="accordion-body" data-en="Acharya Ji can analyze your horoscope to identify malefic planetary influences or weak 10th house placements affecting your career." data-hi="आचार्य जी आपकी कुंडली का विश्लेषण करके अशुभ ग्रहीय प्रभावों या कमजोर 10वें भाव की स्थिति की पहचान कर सकते हैं जो आपके करियर को प्रभावित करते हैं।">
+                                Acharya Ji can analyze your horoscope to identify malefic planetary influences or weak 10th house placements affecting your career. / आचार्य जी आपकी कुंडली का विश्लेषण करके अशुभ ग्रहीय प्रभावों या कमजोर 10वें भाव की स्थिति की पहचान कर सकते हैं जो आपके करियर को प्रभावित करते हैं।
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="faq3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3" data-en="Can Naukari Dosh be fully resolved?" data-hi="क्या नौकरी दोष को पूरी तरह से हल किया जा सकता है?">
+                                Can Naukari Dosh be fully resolved? / क्या नौकरी दोष को पूरी तरह से हल किया जा सकता है?
+                            </button>
+                        </h2>
+                        <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3" data-bs-parent="#naukaridoshFAQ">
+                            <div class="accordion-body" data-en="While Naukari Dosh effects cannot be eliminated, remedies like puja, mantra chanting, and Vastu corrections, guided by Acharya Ji, can significantly improve career prospects." data-hi="हालांकि नौकरी दोष के प्रभावों को समाप्त नहीं किया जा सकता, लेकिन आचार्य जी के मार्गदर्शन में पूजा, मंत्र जाप और वास्तु सुधार जैसे उपाय करियर की संभावनाओं को काफी हद तक सुधार सकते हैं।">
+                                While Naukari Dosh effects cannot be eliminated, remedies like puja, mantra chanting, and Vastu corrections, guided by Acharya Ji, can significantly improve career prospects. / हालांकि नौकरी दोष के प्रभावों को समाप्त नहीं किया जा सकता, लेकिन आचार्य जी के मार्गदर्शन में पूजा, मंत्र जाप और वास्तु सुधार जैसे उपाय करियर की संभावनाओं को काफी हद तक सुधार सकते हैं।
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- JavaScript for Language Toggle -->
+<script>
+    // Language Toggle Function
+    function toggleLanguage(lang) {
+        document.querySelectorAll('[data-en][data-hi]').forEach(element => {
+            element.textContent = element.getAttribute(`data-${lang}`);
+        });
+    }
+</script>
+
+
+
+<?php include("include/footer.php"); ?>

@@ -1,0 +1,11 @@
+/.vscode/
+/.vercel/
+/dist/
+/node_modules/
+.env*
+*.log
+.DS_Store
+Thumbs.db
+/assets/images/QR.jpeg
+/assets/images/svg/arrow.html
+/assets/images/svg/arrowHover.html
